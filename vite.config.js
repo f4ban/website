@@ -13,6 +13,9 @@ export default defineConfig({
       autoInstall: true,
     }),
   ],
+  server: {
+    host: true,
+  },
   css: {
     postcss: {
       plugins: [autoprefixer({})],
