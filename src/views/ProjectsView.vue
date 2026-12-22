@@ -136,16 +136,17 @@ const projectsData = [
     ],
   },
   {
-    id: 2,
-    name: "DWL Dynamic Window Manager",
-    url: "https://github.com/F4ban/dwl",
+    id: 5,
+    name: "codespaces.el",
+    url: "https://github.com/f4ban/codespaces.el",
     description:
-      "Personal fork of the dynamic tiling window manager DWL for Linux and FreeBSD.",
-    image: "/images/projects/dwl.webp",
-    fit: "fill",
+      "An Emacs package for managing GitHub Codespaces and connecting to them via TRAMP, with a completing-read UI for selecting from your codespaces.",
+    image: "/images/projects/codespaces.svg",
+    fit: "icon",
     tags: [
-      { title: "Linux", color: tagColors.Linux },
-      { title: "C", color: tagColors.C },
+      { title: "DevContainer", color: tagColors.DevContainer },
+      { title: "Emacs Lisp", color: tagColors["Emacs Lisp"] },
+      { title: "GitHub", color: tagColors.GitHub },
     ],
   },
   {
@@ -175,17 +176,16 @@ const projectsData = [
     ],
   },
   {
-    id: 5,
-    name: "codespaces.el",
-    url: "https://github.com/f4ban/codespaces.el",
+    id: 2,
+    name: "DWL Dynamic Window Manager",
+    url: "https://github.com/F4ban/dwl",
     description:
-      "An Emacs package for managing GitHub Codespaces and connecting to them via TRAMP, with a completing-read UI for selecting from your codespaces.",
-    image: "/images/projects/codespaces.svg",
-    fit: "icon",
+      "Personal fork of the dynamic tiling window manager DWL for Linux and FreeBSD.",
+    image: "/images/projects/dwl.webp",
+    fit: "fill",
     tags: [
-      { title: "DevContainer", color: tagColors.DevContainer },
-      { title: "Emacs Lisp", color: tagColors["Emacs Lisp"] },
-      { title: "GitHub", color: tagColors.GitHub },
+      { title: "Linux", color: tagColors.Linux },
+      { title: "C", color: tagColors.C },
     ],
   },
   {
