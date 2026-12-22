@@ -180,8 +180,8 @@ const projectsData = [
     url: "https://github.com/f4ban/codespaces.el",
     description:
       "An Emacs package for managing GitHub Codespaces and connecting to them via TRAMP, with a completing-read UI for selecting from your codespaces.",
-    image: "/images/projects/codespaces.gif",
-    fit: "contain",
+    image: "/images/projects/codespaces.svg",
+    fit: "icon",
     tags: [
       { title: "DevContainer", color: tagColors.DevContainer },
       { title: "Emacs Lisp", color: tagColors["Emacs Lisp"] },
