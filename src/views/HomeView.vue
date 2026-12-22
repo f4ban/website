@@ -88,4 +88,8 @@ const stopTimeout = () => {
   background-position: center;
   opacity: 0.3;
 }
+
+h1 {
+  font-family: "Zilla Slab", sans-serif;
+}
 </style>
