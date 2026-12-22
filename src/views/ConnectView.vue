@@ -7,7 +7,6 @@
         </div>
       </div>
       <section>
-
         <div class="row">
           <div class="col-lg-6 col-md-8 mx-auto">
             <form
@@ -68,9 +67,7 @@
 
                 <!-- Message -->
                 <div class="form-group mb-3">
-                  <label for="messageInput" class="form-label">
-                    Message
-                  </label>
+                  <label for="messageInput" class="form-label"> Message </label>
                   <div class="input-group">
                     <div class="input-group-text">
                       <comment-icon fixed-width />
