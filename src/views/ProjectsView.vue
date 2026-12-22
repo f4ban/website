@@ -108,6 +108,10 @@ const tagColors = {
   "Emacs Lisp": "#c065db",
   DevContainer: "#8b5cf6",
   GitHub: "#6b7280",
+  Kubernetes: "#326ce5",
+  Proxmox: "#e57000",
+  ArgoCD: "#ef7b4d",
+  Cloudflare: "#f38020",
 };
 
 const projectsData = [
@@ -172,6 +176,20 @@ const projectsData = [
       { title: "DevContainer", color: tagColors.DevContainer },
       { title: "Emacs Lisp", color: tagColors["Emacs Lisp"] },
       { title: "GitHub", color: tagColors.GitHub },
+    ],
+  },
+  {
+    id: 6,
+    name: "FM-NETZ",
+    url: "https://fm-netz.de",
+    description:
+      "Side business: web hosting and web design for 15 small clients, including non-profit associations. Websites run on a k3s Kubernetes cluster on Proxmox, deployed via GitOps, with Cloudflare for DNS, WAF and CDN.",
+    image: "/images/projects/fm-netz.png",
+    tags: [
+      { title: "Kubernetes", color: tagColors.Kubernetes },
+      { title: "Proxmox", color: tagColors.Proxmox },
+      { title: "ArgoCD", color: tagColors.ArgoCD },
+      { title: "Cloudflare", color: tagColors.Cloudflare },
     ],
   },
 ];
