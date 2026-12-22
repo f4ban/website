@@ -105,6 +105,9 @@ const tagColors = {
   Vuejs: "#10b981",
   GitHubWorkflows: "#6b7280",
   Nginx: "#16a34a",
+  "Emacs Lisp": "#c065db",
+  DevContainer: "#8b5cf6",
+  GitHub: "#6b7280",
 };
 
 const projectsData = [
@@ -156,6 +159,19 @@ const projectsData = [
     tags: [
       { title: "Nginx", color: tagColors.Nginx },
       { title: "Docker", color: tagColors.Docker },
+    ],
+  },
+  {
+    id: 5,
+    name: "codespaces.el",
+    url: "https://github.com/f4ban/codespaces.el",
+    description:
+      "An Emacs package for managing GitHub Codespaces and connecting to them via TRAMP, with a completing-read UI for selecting from your codespaces.",
+    image: "/images/projects/codespaces.gif",
+    tags: [
+      { title: "DevContainer", color: tagColors.DevContainer },
+      { title: "Emacs Lisp", color: tagColors["Emacs Lisp"] },
+      { title: "GitHub", color: tagColors.GitHub },
     ],
   },
 ];
