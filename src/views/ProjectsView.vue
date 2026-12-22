@@ -44,6 +44,12 @@
                   <img
                     :src="project.image"
                     class="card-img-top"
+                    :class="{
+                      'card-img-contain': project.fit === 'contain',
+                      'card-img-icon': project.fit === 'icon',
+                      'card-img-fill': project.fit === 'fill',
+                      'card-img-top-pos': project.position === 'top',
+                    }"
                     :alt="`Screenshot of ${project.name}`"
                   />
                 </a>
@@ -122,6 +128,7 @@ const projectsData = [
     description:
       "Monitoring a microinverter by scraping data from its web interface, converting it into Prometheus metrics and visualizing it with Grafana.",
     image: "/images/projects/grafana.webp",
+    position: "top",
     tags: [
       { title: "Grafana", color: tagColors.Grafana },
       { title: "Prometheus", color: tagColors.Prometheus },
@@ -135,6 +142,7 @@ const projectsData = [
     description:
       "Personal fork of the dynamic tiling window manager DWL for Linux and FreeBSD.",
     image: "/images/projects/dwl.webp",
+    fit: "fill",
     tags: [
       { title: "Linux", color: tagColors.Linux },
       { title: "C", color: tagColors.C },
@@ -160,6 +168,7 @@ const projectsData = [
     description:
       "A weather station connected to WeeWX, generating static pages served through redundant Nginx web servers.",
     image: "/images/projects/weewx.webp",
+    position: "top",
     tags: [
       { title: "Nginx", color: tagColors.Nginx },
       { title: "Docker", color: tagColors.Docker },
@@ -172,6 +181,7 @@ const projectsData = [
     description:
       "An Emacs package for managing GitHub Codespaces and connecting to them via TRAMP, with a completing-read UI for selecting from your codespaces.",
     image: "/images/projects/codespaces.gif",
+    fit: "contain",
     tags: [
       { title: "DevContainer", color: tagColors.DevContainer },
       { title: "Emacs Lisp", color: tagColors["Emacs Lisp"] },
@@ -185,6 +195,7 @@ const projectsData = [
     description:
       "Side business: web hosting and web design for 15 small clients, including non-profit associations. Websites run on a k3s Kubernetes cluster on Proxmox, deployed via GitOps, with Cloudflare for DNS, WAF and CDN.",
     image: "/images/projects/fm-netz.png",
+    fit: "icon",
     tags: [
       { title: "Kubernetes", color: tagColors.Kubernetes },
       { title: "Proxmox", color: tagColors.Proxmox },
@@ -235,12 +246,30 @@ projects.value = projectsData.map((project) => {
 .card-img-top {
   width: 100%;
   height: 200px;
-  object-fit: fit;
+  object-fit: cover;
   object-position: center;
   background-color: #1a1a1a;
   display: block;
   /* Add fading / desaturation */
   filter: grayscale(20%) brightness(80%); /* adjust percentages as needed */
+}
+
+.card-img-contain {
+  object-fit: contain;
+  background-color: #3a3736;
+}
+
+.card-img-icon {
+  object-fit: contain;
+  background-color: #1a1a1a;
+}
+
+.card-img-fill {
+  object-fit: fill;
+}
+
+.card-img-top-pos {
+  object-position: top;
 }
 
 .card-footer {
